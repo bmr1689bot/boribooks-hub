@@ -1,0 +1,823 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Korea Travel Cheat Sheet · 20 Dual-Speed Audio Tracks | BoriBooks</title>
+<meta name="description" content="20 dual-speed Korean audio tracks for the Korea Travel Cheat Sheet — each phrase plays slowly at 0.72× to repeat, then at natural 1.0× speed.">
+<meta name="theme-color" content="#FAF3E8">
+<link rel="canonical" href="https://bmr1689bot.github.io/boribooks-hub/korea-travel-cheat-sheet-audio.html">
+<style>
+  :root {
+    --cream: #FAF3E8;
+    --paper: #FFFBF4;
+    --ink: #14304B;
+    --ink-soft: #42566B;
+    --rule: rgba(20, 48, 75, 0.14);
+    --shadow: 0 6px 20px rgba(20, 48, 75, 0.08);
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0; background: var(--cream); color: var(--ink);
+    font-family: "Nunito", "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", system-ui, -apple-system, "Segoe UI", sans-serif;
+    line-height: 1.5;
+  }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 20px 16px 48px; }
+  .ribbon { height: 6px; background: linear-gradient(90deg, #2F8B72, #EFAC42, #D25343, #3F7CC0, #B7705F, #E5832C); }
+  header.page { padding: 18px 4px 8px; }
+  .kicker { font-size: 0.82rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-soft); font-weight: 700; margin: 0 0 6px; }
+  h1 { font-family: "Fraunces", Georgia, "Times New Roman", serif; font-weight: 900; font-size: clamp(1.55rem, 5.4vw, 2.1rem); line-height: 1.15; margin: 0 0 8px; }
+  .lede { margin: 0 0 12px; color: var(--ink-soft); font-size: 1rem; max-width: 60ch; }
+  .how {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin: 12px 0 6px;
+  }
+  .how div {
+    background: var(--paper); border: 1px solid var(--rule); border-radius: 12px; padding: 10px 12px; font-size: 0.9rem;
+  }
+  .how b { display: block; font-size: 0.98rem; color: var(--ink); }
+  .how .slow b { color: #1E6452; }
+  .how .nat b { color: #B0521A; }
+  .hint { font-size: 0.86rem; color: var(--ink-soft); margin: 8px 0 0; }
+  main { display: grid; gap: 14px; margin-top: 14px; }
+  .card {
+    background: var(--paper); border: 1px solid var(--rule); border-left: 6px solid var(--accent);
+    border-radius: 16px; padding: 14px 14px 12px; box-shadow: var(--shadow);
+  }
+  .card-top { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+  .cnum {
+    background: var(--accent); color: #fff; font-weight: 800; font-size: 0.86rem;
+    border-radius: 8px; padding: 2px 7px; letter-spacing: 0.02em;
+  }
+  .place { font-weight: 800; font-size: 0.82rem; letter-spacing: 0.08em; color: var(--accent-deep); }
+  .speed-badge {
+    margin-left: auto; background: var(--accent-soft); color: var(--ink); font-weight: 800;
+    font-size: 0.78rem; border-radius: 999px; padding: 3px 10px; white-space: nowrap;
+  }
+  .ko { font-size: clamp(1.42rem, 5.6vw, 1.85rem); font-weight: 800; line-height: 1.3; margin: 10px 0 4px; letter-spacing: -0.01em; word-break: keep-all; }
+  .ko .slot { border-bottom: 4px solid #FFD066; border-radius: 2px; }
+  .rom { margin: 0; font-style: italic; color: var(--ink-soft); font-size: 0.95rem; }
+  .en { margin: 2px 0 0; font-size: 1rem; font-weight: 600; }
+  .ex {
+    word-break: keep-all;
+    margin: 10px 0 0; background: #FFF6DC; border: 1px solid rgba(176, 82, 26, 0.25);
+    border-radius: 10px; padding: 8px 10px; font-size: 0.9rem; line-height: 1.5;
+  }
+  .ex-tag {
+    display: inline-block; background: #14304B; color: #fff; font-size: 0.72rem; font-weight: 800;
+    border-radius: 6px; padding: 1px 6px; margin-right: 4px; vertical-align: 1px;
+  }
+  .ex-rom { font-style: italic; color: var(--ink-soft); }
+  .ex-en { display: block; color: var(--ink-soft); }
+  .player-row { display: flex; align-items: center; gap: 12px; margin-top: 12px; }
+  .play {
+    flex: 0 0 auto; width: 54px; height: 54px; border-radius: 50%; border: 0; cursor: pointer;
+    background: var(--accent); color: #fff; display: grid; place-items: center;
+    box-shadow: 0 3px 0 var(--accent-deep); transition: transform 0.06s ease;
+  }
+  .play:active { transform: translateY(2px); box-shadow: 0 1px 0 var(--accent-deep); }
+  .play svg { width: 26px; height: 26px; fill: currentColor; }
+  .play .ic-pause { display: none; }
+  .card.playing .play .ic-play { display: none; }
+  .card.playing .play .ic-pause { display: block; }
+  .player-main { flex: 1 1 auto; min-width: 0; }
+  .bar { height: 8px; border-radius: 999px; background: var(--accent-soft); overflow: hidden; cursor: pointer; }
+  .bar-fill { height: 100%; width: 0%; background: var(--accent); border-radius: 999px; }
+  .segs { display: flex; align-items: center; gap: 6px; margin-top: 7px; flex-wrap: wrap; }
+  .seg {
+    border: 1px solid var(--rule); background: #fff; color: var(--ink); border-radius: 999px;
+    padding: 3px 9px; font: inherit; font-size: 0.8rem; font-weight: 700; cursor: pointer;
+    display: inline-flex; gap: 5px; align-items: baseline;
+  }
+  .seg .seg-time { font-weight: 600; color: var(--ink-soft); font-variant-numeric: tabular-nums; }
+  .seg-slow.active { background: #DFF0E8; border-color: #2F8B72; color: #1E6452; }
+  .seg-nat.active { background: #FBE7BF; border-color: #DE9A2C; color: #7A5210; }
+  .seg.done { opacity: 0.62; }
+  .seg-arrow { color: var(--ink-soft); font-size: 0.85rem; }
+  .dur { margin-left: auto; font-size: 0.8rem; color: var(--ink-soft); font-variant-numeric: tabular-nums; font-weight: 700; }
+  footer.page { margin-top: 26px; padding: 14px 4px 0; border-top: 1px solid var(--rule); font-size: 0.84rem; color: var(--ink-soft); }
+  footer.page p { margin: 0 0 6px; }
+  @media (max-width: 380px) {
+    .how { grid-template-columns: 1fr; }
+    .speed-badge { margin-left: 0; }
+    .play { width: 48px; height: 48px; }
+  }
+  @media (prefers-reduced-motion: reduce) { .play { transition: none; } }
+</style>
+</head>
+<body>
+<div class="ribbon" aria-hidden="true"></div>
+<div class="wrap">
+  <header class="page">
+    <p class="kicker">BoriBooks · Korea Travel Cheat Sheet</p>
+    <h1>20 Dual-Speed Audio Tracks</h1>
+    <p class="lede">Every card&rsquo;s key phrase, played twice in one track &mdash; first slowly so you can listen and repeat, then at natural speed so you recognise it when a staff member speaks.</p>
+    <div class="how">
+      <div class="slow"><b>0.72× Slow</b>Listen, then say it back.</div>
+      <div class="nat"><b>1.0× Natural</b>Real-life pace &mdash; listen for the phrase.</div>
+    </div>
+    <p class="hint">Tap the play button, or tap <strong>0.72× Slow</strong> / <strong>1.0× Natural</strong> to jump straight to that part.</p>
+  </header>
+
+  <main aria-label="20 audio tracks">
+
+    <article class="card" id="card-01" style="--accent:#2F8B72;--accent-deep:#1E6452;--accent-soft:#DFF0E8">
+      <div class="card-top">
+        <span class="cnum">01</span>
+        <span class="place">AIRPORT</span>
+        <span class="speed-badge" aria-label="Plays 0.72 times slow, then 1.0 times natural speed">0.72× → 1.0×</span>
+      </div>
+      <p class="ko" lang="ko">공항 리무진 버스 타는 곳이 어디예요?</p>
+      <p class="rom">Gonghang rimujin beoseu taneun gosi eodiyeyo?</p>
+      <p class="en">Where do I catch the airport limousine bus?</p>
+      <div class="player-row">
+        <button class="play" type="button" aria-label="Play track 01: AIRPORT">
+          <svg class="ic-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l11-6.5a1 1 0 0 0 0-1.72l-11-6.5A1 1 0 0 0 8 5.5z"/></svg>
+          <svg class="ic-pause" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="5" width="4.2" height="14" rx="1.2"/><rect x="13.8" y="5" width="4.2" height="14" rx="1.2"/></svg>
+        </button>
+        <div class="player-main">
+          <div class="bar" role="presentation"><div class="bar-fill"></div></div>
+          <div class="segs">
+            <button class="seg seg-slow" type="button" data-jump="slow" aria-label="Jump to slow pronunciation 0.72 times speed">
+              <span class="seg-name">0.72× Slow</span><span class="seg-time">0:00</span>
+            </button>
+            <span class="seg-arrow" aria-hidden="true">→</span>
+            <button class="seg seg-nat" type="button" data-jump="nat" aria-label="Jump to natural speed 1.0 times">
+              <span class="seg-name">1.0× Natural</span><span class="seg-time">0:04</span>
+            </button>
+            <span class="dur">0:06</span>
+          </div>
+        </div>
+      </div>
+      <audio preload="none" src="assets/audio/korea-travel-cheat-sheet/01-airport.mp3" data-slow-end="3.379" data-nat-start="4.305" data-nat-end="6.566" data-dur="6.928"></audio>
+    </article>
+
+    <article class="card" id="card-02" style="--accent:#DE9A2C;--accent-deep:#7A5210;--accent-soft:#FBE7BF">
+      <div class="card-top">
+        <span class="cnum">02</span>
+        <span class="place">TAXI</span>
+        <span class="speed-badge" aria-label="Plays 0.72 times slow, then 1.0 times natural speed">0.72× → 1.0×</span>
+      </div>
+      <p class="ko" lang="ko">이 주소로 가 주세요.</p>
+      <p class="rom">I jusoro ga juseyo.</p>
+      <p class="en">Please take me to this address.</p>
+      <div class="player-row">
+        <button class="play" type="button" aria-label="Play track 02: TAXI">
+          <svg class="ic-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l11-6.5a1 1 0 0 0 0-1.72l-11-6.5A1 1 0 0 0 8 5.5z"/></svg>
+          <svg class="ic-pause" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="5" width="4.2" height="14" rx="1.2"/><rect x="13.8" y="5" width="4.2" height="14" rx="1.2"/></svg>
+        </button>
+        <div class="player-main">
+          <div class="bar" role="presentation"><div class="bar-fill"></div></div>
+          <div class="segs">
+            <button class="seg seg-slow" type="button" data-jump="slow" aria-label="Jump to slow pronunciation 0.72 times speed">
+              <span class="seg-name">0.72× Slow</span><span class="seg-time">0:00</span>
+            </button>
+            <span class="seg-arrow" aria-hidden="true">→</span>
+            <button class="seg seg-nat" type="button" data-jump="nat" aria-label="Jump to natural speed 1.0 times">
+              <span class="seg-name">1.0× Natural</span><span class="seg-time">0:02</span>
+            </button>
+            <span class="dur">0:04</span>
+          </div>
+        </div>
+      </div>
+      <audio preload="none" src="assets/audio/korea-travel-cheat-sheet/02-taxi.mp3" data-slow-end="1.807" data-nat-start="2.738" data-nat-end="3.858" data-dur="4.233"></audio>
+    </article>
+
+    <article class="card" id="card-03" style="--accent:#C9473A;--accent-deep:#A8392D;--accent-soft:#FBE4DE">
+      <div class="card-top">
+        <span class="cnum">03</span>
+        <span class="place">RESTAURANT</span>
+        <span class="speed-badge" aria-label="Plays 0.72 times slow, then 1.0 times natural speed">0.72× → 1.0×</span>
+      </div>
+      <p class="ko" lang="ko">덜 맵게 해 주세요.</p>
+      <p class="rom">Deol maepge hae juseyo.</p>
+      <p class="en">Please make it less spicy.</p>
+      <div class="player-row">
+        <button class="play" type="button" aria-label="Play track 03: RESTAURANT">
+          <svg class="ic-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l11-6.5a1 1 0 0 0 0-1.72l-11-6.5A1 1 0 0 0 8 5.5z"/></svg>
+          <svg class="ic-pause" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="5" width="4.2" height="14" rx="1.2"/><rect x="13.8" y="5" width="4.2" height="14" rx="1.2"/></svg>
+        </button>
+        <div class="player-main">
+          <div class="bar" role="presentation"><div class="bar-fill"></div></div>
+          <div class="segs">
+            <button class="seg seg-slow" type="button" data-jump="slow" aria-label="Jump to slow pronunciation 0.72 times speed">
+              <span class="seg-name">0.72× Slow</span><span class="seg-time">0:00</span>
+            </button>
+            <span class="seg-arrow" aria-hidden="true">→</span>
+            <button class="seg seg-nat" type="button" data-jump="nat" aria-label="Jump to natural speed 1.0 times">
+              <span class="seg-name">1.0× Natural</span><span class="seg-time">0:02</span>
+            </button>
+            <span class="dur">0:04</span>
+          </div>
+        </div>
+      </div>
+      <audio preload="none" src="assets/audio/korea-travel-cheat-sheet/03-restaurant.mp3" data-slow-end="1.836" data-nat-start="2.756" data-nat-end="3.907" data-dur="4.269"></audio>
+    </article>
+
+    <article class="card" id="card-04" style="--accent:#3F7CC0;--accent-deep:#1F4B84;--accent-soft:#DCE9F8">
+      <div class="card-top">
+        <span class="cnum">04</span>
+        <span class="place">SUBWAY</span>
+        <span class="speed-badge" aria-label="Plays 0.72 times slow, then 1.0 times natural speed">0.72× → 1.0×</span>
+      </div>
+      <p class="ko" lang="ko">이 지하철이 서울역으로 가요?</p>
+      <p class="rom">I jihacheori Seoullyeogeuro gayo?</p>
+      <p class="en">Does this train go to Seoul Station?</p>
+      <div class="player-row">
+        <button class="play" type="button" aria-label="Play track 04: SUBWAY">
+          <svg class="ic-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l11-6.5a1 1 0 0 0 0-1.72l-11-6.5A1 1 0 0 0 8 5.5z"/></svg>
+          <svg class="ic-pause" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="5" width="4.2" height="14" rx="1.2"/><rect x="13.8" y="5" width="4.2" height="14" rx="1.2"/></svg>
+        </button>
+        <div class="player-main">
+          <div class="bar" role="presentation"><div class="bar-fill"></div></div>
+          <div class="segs">
+            <button class="seg seg-slow" type="button" data-jump="slow" aria-label="Jump to slow pronunciation 0.72 times speed">
+              <span class="seg-name">0.72× Slow</span><span class="seg-time">0:00</span>
+            </button>
+            <span class="seg-arrow" aria-hidden="true">→</span>
+            <button class="seg seg-nat" type="button" data-jump="nat" aria-label="Jump to natural speed 1.0 times">
+              <span class="seg-name">1.0× Natural</span><span class="seg-time">0:03</span>
+            </button>
+            <span class="dur">0:05</span>
+          </div>
+        </div>
+      </div>
+      <audio preload="none" src="assets/audio/korea-travel-cheat-sheet/04-subway.mp3" data-slow-end="2.84" data-nat-start="3.766" data-nat-end="5.633" data-dur="5.998"></audio>
+    </article>
+
+    <article class="card" id="card-05" style="--accent:#3C5C8C;--accent-deep:#162B49;--accent-soft:#DCE4F0">
+      <div class="card-top">
+        <span class="cnum">05</span>
+        <span class="place">HOTEL</span>
+        <span class="speed-badge" aria-label="Plays 0.72 times slow, then 1.0 times natural speed">0.72× → 1.0×</span>
+      </div>
+      <p class="ko" lang="ko">체크인할게요.</p>
+      <p class="rom">Chekeu-inhalgeyo.</p>
+      <p class="en">I’d like to check in.</p>
+      <div class="player-row">
+        <button class="play" type="button" aria-label="Play track 05: HOTEL">
+          <svg class="ic-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l11-6.5a1 1 0 0 0 0-1.72l-11-6.5A1 1 0 0 0 8 5.5z"/></svg>
+          <svg class="ic-pause" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="5" width="4.2" height="14" rx="1.2"/><rect x="13.8" y="5" width="4.2" height="14" rx="1.2"/></svg>
+        </button>
+        <div class="player-main">
+          <div class="bar" role="presentation"><div class="bar-fill"></div></div>
+          <div class="segs">
+            <button class="seg seg-slow" type="button" data-jump="slow" aria-label="Jump to slow pronunciation 0.72 times speed">
+              <span class="seg-name">0.72× Slow</span><span class="seg-time">0:00</span>
+            </button>
+            <span class="seg-arrow" aria-hidden="true">→</span>
+            <button class="seg seg-nat" type="button" data-jump="nat" aria-label="Jump to natural speed 1.0 times">
+              <span class="seg-name">1.0× Natural</span><span class="seg-time">0:02</span>
+            </button>
+            <span class="dur">0:03</span>
+          </div>
+        </div>
+      </div>
+      <audio preload="none" src="assets/audio/korea-travel-cheat-sheet/05-hotel.mp3" data-slow-end="1.506" data-nat-start="2.427" data-nat-end="3.337" data-dur="3.7"></audio>
+    </article>
+
+    <article class="card" id="card-06" style="--accent:#B7705F;--accent-deep:#7E463A;--accent-soft:#F4E1DB">
+      <div class="card-top">
+        <span class="cnum">06</span>
+        <span class="place">CAFE</span>
+        <span class="speed-badge" aria-label="Plays 0.72 times slow, then 1.0 times natural speed">0.72× → 1.0×</span>
+      </div>
+      <p class="ko" lang="ko">아이스 아메리카노 한 잔 주세요.</p>
+      <p class="rom">Aiseu americano han jan juseyo.</p>
+      <p class="en">One iced Americano, please.</p>
+      <div class="player-row">
+        <button class="play" type="button" aria-label="Play track 06: CAFE">
+          <svg class="ic-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l11-6.5a1 1 0 0 0 0-1.72l-11-6.5A1 1 0 0 0 8 5.5z"/></svg>
+          <svg class="ic-pause" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="5" width="4.2" height="14" rx="1.2"/><rect x="13.8" y="5" width="4.2" height="14" rx="1.2"/></svg>
+        </button>
+        <div class="player-main">
+          <div class="bar" role="presentation"><div class="bar-fill"></div></div>
+          <div class="segs">
+            <button class="seg seg-slow" type="button" data-jump="slow" aria-label="Jump to slow pronunciation 0.72 times speed">
+              <span class="seg-name">0.72× Slow</span><span class="seg-time">0:00</span>
+            </button>
+            <span class="seg-arrow" aria-hidden="true">→</span>
+            <button class="seg seg-nat" type="button" data-jump="nat" aria-label="Jump to natural speed 1.0 times">
+              <span class="seg-name">1.0× Natural</span><span class="seg-time">0:03</span>
+            </button>
+            <span class="dur">0:05</span>
+          </div>
+        </div>
+      </div>
+      <audio preload="none" src="assets/audio/korea-travel-cheat-sheet/06-cafe.mp3" data-slow-end="2.728" data-nat-start="3.655" data-nat-end="5.446" data-dur="5.866"></audio>
+    </article>
+
+    <article class="card" id="card-07" style="--accent:#2F937A;--accent-deep:#1B6553;--accent-soft:#D8F2EA">
+      <div class="card-top">
+        <span class="cnum">07</span>
+        <span class="place">CONVENIENCE STORE</span>
+        <span class="speed-badge" aria-label="Plays 0.72 times slow, then 1.0 times natural speed">0.72× → 1.0×</span>
+      </div>
+      <p class="ko" lang="ko">전자레인지는 어디에 있어요?</p>
+      <p class="rom">Jeonjareinjineun eodie isseoyo?</p>
+      <p class="en">Where is the microwave?</p>
+      <div class="player-row">
+        <button class="play" type="button" aria-label="Play track 07: CONVENIENCE STORE">
+          <svg class="ic-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l11-6.5a1 1 0 0 0 0-1.72l-11-6.5A1 1 0 0 0 8 5.5z"/></svg>
+          <svg class="ic-pause" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="5" width="4.2" height="14" rx="1.2"/><rect x="13.8" y="5" width="4.2" height="14" rx="1.2"/></svg>
+        </button>
+        <div class="player-main">
+          <div class="bar" role="presentation"><div class="bar-fill"></div></div>
+          <div class="segs">
+            <button class="seg seg-slow" type="button" data-jump="slow" aria-label="Jump to slow pronunciation 0.72 times speed">
+              <span class="seg-name">0.72× Slow</span><span class="seg-time">0:00</span>
+            </button>
+            <span class="seg-arrow" aria-hidden="true">→</span>
+            <button class="seg seg-nat" type="button" data-jump="nat" aria-label="Jump to natural speed 1.0 times">
+              <span class="seg-name">1.0× Natural</span><span class="seg-time">0:04</span>
+            </button>
+            <span class="dur">0:06</span>
+          </div>
+        </div>
+      </div>
+      <audio preload="none" src="assets/audio/korea-travel-cheat-sheet/07-convenience-store.mp3" data-slow-end="3.34" data-nat-start="4.268" data-nat-end="6.5" data-dur="6.861"></audio>
+    </article>
+
+    <article class="card" id="card-08" style="--accent:#E5832C;--accent-deep:#7C4409;--accent-soft:#FCE5C8">
+      <div class="card-top">
+        <span class="cnum">08</span>
+        <span class="place">SHOPPING</span>
+        <span class="speed-badge" aria-label="Plays 0.72 times slow, then 1.0 times natural speed">0.72× → 1.0×</span>
+      </div>
+      <p class="ko" lang="ko">이거 얼마예요?</p>
+      <p class="rom">Igeo eolmayeyo?</p>
+      <p class="en">How much is this?</p>
+      <div class="player-row">
+        <button class="play" type="button" aria-label="Play track 08: SHOPPING">
+          <svg class="ic-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l11-6.5a1 1 0 0 0 0-1.72l-11-6.5A1 1 0 0 0 8 5.5z"/></svg>
+          <svg class="ic-pause" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="5" width="4.2" height="14" rx="1.2"/><rect x="13.8" y="5" width="4.2" height="14" rx="1.2"/></svg>
+        </button>
+        <div class="player-main">
+          <div class="bar" role="presentation"><div class="bar-fill"></div></div>
+          <div class="segs">
+            <button class="seg seg-slow" type="button" data-jump="slow" aria-label="Jump to slow pronunciation 0.72 times speed">
+              <span class="seg-name">0.72× Slow</span><span class="seg-time">0:00</span>
+            </button>
+            <span class="seg-arrow" aria-hidden="true">→</span>
+            <button class="seg seg-nat" type="button" data-jump="nat" aria-label="Jump to natural speed 1.0 times">
+              <span class="seg-name">1.0× Natural</span><span class="seg-time">0:02</span>
+            </button>
+            <span class="dur">0:03</span>
+          </div>
+        </div>
+      </div>
+      <audio preload="none" src="assets/audio/korea-travel-cheat-sheet/08-shopping.mp3" data-slow-end="1.633" data-nat-start="2.555" data-nat-end="3.557" data-dur="3.919"></audio>
+    </article>
+
+    <article class="card" id="card-09" style="--accent:#2C8CA0;--accent-deep:#15586A;--accent-soft:#D8EEF2">
+      <div class="card-top">
+        <span class="cnum">09</span>
+        <span class="place">PHARMACY</span>
+        <span class="speed-badge" aria-label="Plays 0.72 times slow, then 1.0 times natural speed">0.72× → 1.0×</span>
+      </div>
+      <p class="ko" lang="ko">감기약 주세요.</p>
+      <p class="rom">Gamgiyak juseyo.</p>
+      <p class="en">Cold medicine, please.</p>
+      <div class="player-row">
+        <button class="play" type="button" aria-label="Play track 09: PHARMACY">
+          <svg class="ic-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l11-6.5a1 1 0 0 0 0-1.72l-11-6.5A1 1 0 0 0 8 5.5z"/></svg>
+          <svg class="ic-pause" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="5" width="4.2" height="14" rx="1.2"/><rect x="13.8" y="5" width="4.2" height="14" rx="1.2"/></svg>
+        </button>
+        <div class="player-main">
+          <div class="bar" role="presentation"><div class="bar-fill"></div></div>
+          <div class="segs">
+            <button class="seg seg-slow" type="button" data-jump="slow" aria-label="Jump to slow pronunciation 0.72 times speed">
+              <span class="seg-name">0.72× Slow</span><span class="seg-time">0:00</span>
+            </button>
+            <span class="seg-arrow" aria-hidden="true">→</span>
+            <button class="seg seg-nat" type="button" data-jump="nat" aria-label="Jump to natural speed 1.0 times">
+              <span class="seg-name">1.0× Natural</span><span class="seg-time">0:02</span>
+            </button>
+            <span class="dur">0:04</span>
+          </div>
+        </div>
+      </div>
+      <audio preload="none" src="assets/audio/korea-travel-cheat-sheet/09-pharmacy.mp3" data-slow-end="1.798" data-nat-start="2.718" data-nat-end="3.84" data-dur="4.204"></audio>
+    </article>
+
+    <article class="card" id="card-10" style="--accent:#6E9A33;--accent-deep:#3F5C17;--accent-soft:#E4EFD0">
+      <div class="card-top">
+        <span class="cnum">10</span>
+        <span class="place">DIRECTIONS</span>
+        <span class="speed-badge" aria-label="Plays 0.72 times slow, then 1.0 times natural speed">0.72× → 1.0×</span>
+      </div>
+      <p class="ko" lang="ko">화장실이 어디에 있어요?</p>
+      <p class="rom">Hwajangsiri eodie isseoyo?</p>
+      <p class="en">Where is the restroom?</p>
+      <div class="player-row">
+        <button class="play" type="button" aria-label="Play track 10: DIRECTIONS">
+          <svg class="ic-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l11-6.5a1 1 0 0 0 0-1.72l-11-6.5A1 1 0 0 0 8 5.5z"/></svg>
+          <svg class="ic-pause" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="5" width="4.2" height="14" rx="1.2"/><rect x="13.8" y="5" width="4.2" height="14" rx="1.2"/></svg>
+        </button>
+        <div class="player-main">
+          <div class="bar" role="presentation"><div class="bar-fill"></div></div>
+          <div class="segs">
+            <button class="seg seg-slow" type="button" data-jump="slow" aria-label="Jump to slow pronunciation 0.72 times speed">
+              <span class="seg-name">0.72× Slow</span><span class="seg-time">0:00</span>
+            </button>
+            <span class="seg-arrow" aria-hidden="true">→</span>
+            <button class="seg seg-nat" type="button" data-jump="nat" aria-label="Jump to natural speed 1.0 times">
+              <span class="seg-name">1.0× Natural</span><span class="seg-time">0:03</span>
+            </button>
+            <span class="dur">0:06</span>
+          </div>
+        </div>
+      </div>
+      <audio preload="none" src="assets/audio/korea-travel-cheat-sheet/10-directions.mp3" data-slow-end="2.887" data-nat-start="3.804" data-nat-end="5.708" data-dur="6.065"></audio>
+    </article>
+
+    <article class="card" id="card-11" style="--accent:#B52A2C;--accent-deep:#7C1B2B;--accent-soft:#F7DEDC">
+      <div class="card-top">
+        <span class="cnum">11</span>
+        <span class="place">EMERGENCY</span>
+        <span class="speed-badge" aria-label="Plays 0.72 times slow, then 1.0 times natural speed">0.72× → 1.0×</span>
+      </div>
+      <p class="ko" lang="ko">도와주세요.</p>
+      <p class="rom">Dowajuseyo.</p>
+      <p class="en">Please help me.</p>
+      <div class="player-row">
+        <button class="play" type="button" aria-label="Play track 11: EMERGENCY">
+          <svg class="ic-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l11-6.5a1 1 0 0 0 0-1.72l-11-6.5A1 1 0 0 0 8 5.5z"/></svg>
+          <svg class="ic-pause" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="5" width="4.2" height="14" rx="1.2"/><rect x="13.8" y="5" width="4.2" height="14" rx="1.2"/></svg>
+        </button>
+        <div class="player-main">
+          <div class="bar" role="presentation"><div class="bar-fill"></div></div>
+          <div class="segs">
+            <button class="seg seg-slow" type="button" data-jump="slow" aria-label="Jump to slow pronunciation 0.72 times speed">
+              <span class="seg-name">0.72× Slow</span><span class="seg-time">0:00</span>
+            </button>
+            <span class="seg-arrow" aria-hidden="true">→</span>
+            <button class="seg seg-nat" type="button" data-jump="nat" aria-label="Jump to natural speed 1.0 times">
+              <span class="seg-name">1.0× Natural</span><span class="seg-time">0:02</span>
+            </button>
+            <span class="dur">0:03</span>
+          </div>
+        </div>
+      </div>
+      <audio preload="none" src="assets/audio/korea-travel-cheat-sheet/11-emergency.mp3" data-slow-end="1.319" data-nat-start="2.266" data-nat-end="3.041" data-dur="3.419"></audio>
+    </article>
+
+    <article class="card" id="card-12" style="--accent:#6B4BA3;--accent-deep:#4A3278;--accent-soft:#E9E0F5">
+      <div class="card-top">
+        <span class="cnum">12</span>
+        <span class="place">PAYMENT &amp; TAX REFUND</span>
+        <span class="speed-badge" aria-label="Plays 0.72 times slow, then 1.0 times natural speed">0.72× → 1.0×</span>
+      </div>
+      <p class="ko" lang="ko">택스리펀 받을 수 있어요?</p>
+      <p class="rom">Taekseuripeon badeul su isseoyo?</p>
+      <p class="en">Can I get a tax refund?</p>
+      <div class="player-row">
+        <button class="play" type="button" aria-label="Play track 12: PAYMENT &amp; TAX REFUND">
+          <svg class="ic-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l11-6.5a1 1 0 0 0 0-1.72l-11-6.5A1 1 0 0 0 8 5.5z"/></svg>
+          <svg class="ic-pause" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="5" width="4.2" height="14" rx="1.2"/><rect x="13.8" y="5" width="4.2" height="14" rx="1.2"/></svg>
+        </button>
+        <div class="player-main">
+          <div class="bar" role="presentation"><div class="bar-fill"></div></div>
+          <div class="segs">
+            <button class="seg seg-slow" type="button" data-jump="slow" aria-label="Jump to slow pronunciation 0.72 times speed">
+              <span class="seg-name">0.72× Slow</span><span class="seg-time">0:00</span>
+            </button>
+            <span class="seg-arrow" aria-hidden="true">→</span>
+            <button class="seg seg-nat" type="button" data-jump="nat" aria-label="Jump to natural speed 1.0 times">
+              <span class="seg-name">1.0× Natural</span><span class="seg-time">0:03</span>
+            </button>
+            <span class="dur">0:05</span>
+          </div>
+        </div>
+      </div>
+      <audio preload="none" src="assets/audio/korea-travel-cheat-sheet/12-payment-tax-refund.mp3" data-slow-end="2.382" data-nat-start="3.308" data-nat-end="4.85" data-dur="5.33"></audio>
+    </article>
+
+    <article class="card" id="card-13" style="--accent:#D24525;--accent-deep:#8E2A12;--accent-soft:#FCE0D6">
+      <div class="card-top">
+        <span class="cnum">13</span>
+        <span class="place">STREET FOOD &amp; MARKETS</span>
+        <span class="speed-badge" aria-label="Plays 0.72 times slow, then 1.0 times natural speed">0.72× → 1.0×</span>
+      </div>
+      <p class="ko" lang="ko">이거 하나 주세요.</p>
+      <p class="rom">Igeo hana juseyo.</p>
+      <p class="en">One of these, please.</p>
+      <div class="player-row">
+        <button class="play" type="button" aria-label="Play track 13: STREET FOOD &amp; MARKETS">
+          <svg class="ic-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l11-6.5a1 1 0 0 0 0-1.72l-11-6.5A1 1 0 0 0 8 5.5z"/></svg>
+          <svg class="ic-pause" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="5" width="4.2" height="14" rx="1.2"/><rect x="13.8" y="5" width="4.2" height="14" rx="1.2"/></svg>
+        </button>
+        <div class="player-main">
+          <div class="bar" role="presentation"><div class="bar-fill"></div></div>
+          <div class="segs">
+            <button class="seg seg-slow" type="button" data-jump="slow" aria-label="Jump to slow pronunciation 0.72 times speed">
+              <span class="seg-name">0.72× Slow</span><span class="seg-time">0:00</span>
+            </button>
+            <span class="seg-arrow" aria-hidden="true">→</span>
+            <button class="seg seg-nat" type="button" data-jump="nat" aria-label="Jump to natural speed 1.0 times">
+              <span class="seg-name">1.0× Natural</span><span class="seg-time">0:02</span>
+            </button>
+            <span class="dur">0:03</span>
+          </div>
+        </div>
+      </div>
+      <audio preload="none" src="assets/audio/korea-travel-cheat-sheet/13-street-food-market.mp3" data-slow-end="1.349" data-nat-start="2.272" data-nat-end="3.063" data-dur="3.422"></audio>
+    </article>
+
+    <article class="card" id="card-14" style="--accent:#B23E77;--accent-deep:#7A2650;--accent-soft:#F8DFEA">
+      <div class="card-top">
+        <span class="cnum">14</span>
+        <span class="place">FOOD DELIVERY</span>
+        <span class="speed-badge" aria-label="Plays 0.72 times slow, then 1.0 times natural speed">0.72× → 1.0×</span>
+      </div>
+      <p class="ko" lang="ko">배달 음식이 도착하면 알려 주세요.</p>
+      <p class="rom">Baedal eumsigi dochakhamyeon allyeo juseyo.</p>
+      <p class="en">Please let me know when my food delivery arrives.</p>
+      <div class="player-row">
+        <button class="play" type="button" aria-label="Play track 14: FOOD DELIVERY">
+          <svg class="ic-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l11-6.5a1 1 0 0 0 0-1.72l-11-6.5A1 1 0 0 0 8 5.5z"/></svg>
+          <svg class="ic-pause" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="5" width="4.2" height="14" rx="1.2"/><rect x="13.8" y="5" width="4.2" height="14" rx="1.2"/></svg>
+        </button>
+        <div class="player-main">
+          <div class="bar" role="presentation"><div class="bar-fill"></div></div>
+          <div class="segs">
+            <button class="seg seg-slow" type="button" data-jump="slow" aria-label="Jump to slow pronunciation 0.72 times speed">
+              <span class="seg-name">0.72× Slow</span><span class="seg-time">0:00</span>
+            </button>
+            <span class="seg-arrow" aria-hidden="true">→</span>
+            <button class="seg seg-nat" type="button" data-jump="nat" aria-label="Jump to natural speed 1.0 times">
+              <span class="seg-name">1.0× Natural</span><span class="seg-time">0:04</span>
+            </button>
+            <span class="dur">0:06</span>
+          </div>
+        </div>
+      </div>
+      <audio preload="none" src="assets/audio/korea-travel-cheat-sheet/14-food-delivery.mp3" data-slow-end="3.379" data-nat-start="4.308" data-nat-end="6.567" data-dur="6.927"></audio>
+    </article>
+
+    <article class="card" id="card-15" style="--accent:#3590BF;--accent-deep:#1B5C82;--accent-soft:#D7ECF7">
+      <div class="card-top">
+        <span class="cnum">15</span>
+        <span class="place">KIOSK HELP</span>
+        <span class="speed-badge" aria-label="Plays 0.72 times slow, then 1.0 times natural speed">0.72× → 1.0×</span>
+      </div>
+      <p class="ko" lang="ko">키오스크 주문을 도와주세요.</p>
+      <p class="rom">Kioskeu jumuneul dowajuseyo.</p>
+      <p class="en">Please help me order at this kiosk.</p>
+      <div class="player-row">
+        <button class="play" type="button" aria-label="Play track 15: KIOSK HELP">
+          <svg class="ic-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l11-6.5a1 1 0 0 0 0-1.72l-11-6.5A1 1 0 0 0 8 5.5z"/></svg>
+          <svg class="ic-pause" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="5" width="4.2" height="14" rx="1.2"/><rect x="13.8" y="5" width="4.2" height="14" rx="1.2"/></svg>
+        </button>
+        <div class="player-main">
+          <div class="bar" role="presentation"><div class="bar-fill"></div></div>
+          <div class="segs">
+            <button class="seg seg-slow" type="button" data-jump="slow" aria-label="Jump to slow pronunciation 0.72 times speed">
+              <span class="seg-name">0.72× Slow</span><span class="seg-time">0:00</span>
+            </button>
+            <span class="seg-arrow" aria-hidden="true">→</span>
+            <button class="seg seg-nat" type="button" data-jump="nat" aria-label="Jump to natural speed 1.0 times">
+              <span class="seg-name">1.0× Natural</span><span class="seg-time">0:03</span>
+            </button>
+            <span class="dur">0:06</span>
+          </div>
+        </div>
+      </div>
+      <audio preload="none" src="assets/audio/korea-travel-cheat-sheet/15-kiosk-help.mp3" data-slow-end="2.88" data-nat-start="3.798" data-nat-end="5.693" data-dur="6.051"></audio>
+    </article>
+
+    <article class="card" id="card-16" style="--accent:#96402E;--accent-deep:#69291C;--accent-soft:#F5DFD8">
+      <div class="card-top">
+        <span class="cnum">16</span>
+        <span class="place">SOLO DINING &amp; BBQ</span>
+        <span class="speed-badge" aria-label="Plays 0.72 times slow, then 1.0 times natural speed">0.72× → 1.0×</span>
+      </div>
+      <p class="ko" lang="ko">혼자 먹을 수 있어요?</p>
+      <p class="rom">Honja meogeul su isseoyo?</p>
+      <p class="en">Can I eat here alone?</p>
+      <div class="player-row">
+        <button class="play" type="button" aria-label="Play track 16: SOLO DINING &amp; BBQ">
+          <svg class="ic-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l11-6.5a1 1 0 0 0 0-1.72l-11-6.5A1 1 0 0 0 8 5.5z"/></svg>
+          <svg class="ic-pause" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="5" width="4.2" height="14" rx="1.2"/><rect x="13.8" y="5" width="4.2" height="14" rx="1.2"/></svg>
+        </button>
+        <div class="player-main">
+          <div class="bar" role="presentation"><div class="bar-fill"></div></div>
+          <div class="segs">
+            <button class="seg seg-slow" type="button" data-jump="slow" aria-label="Jump to slow pronunciation 0.72 times speed">
+              <span class="seg-name">0.72× Slow</span><span class="seg-time">0:00</span>
+            </button>
+            <span class="seg-arrow" aria-hidden="true">→</span>
+            <button class="seg seg-nat" type="button" data-jump="nat" aria-label="Jump to natural speed 1.0 times">
+              <span class="seg-name">1.0× Natural</span><span class="seg-time">0:03</span>
+            </button>
+            <span class="dur">0:05</span>
+          </div>
+        </div>
+      </div>
+      <audio preload="none" src="assets/audio/korea-travel-cheat-sheet/16-solo-dining-bbq.mp3" data-slow-end="2.213" data-nat-start="3.13" data-nat-end="4.716" data-dur="5.072"></audio>
+    </article>
+
+    <article class="card" id="card-17" style="--accent:#8F6E4A;--accent-deep:#5E452A;--accent-soft:#F0E6D4">
+      <div class="card-top">
+        <span class="cnum">17</span>
+        <span class="place">LUGGAGE STORAGE</span>
+        <span class="speed-badge" aria-label="Plays 0.72 times slow, then 1.0 times natural speed">0.72× → 1.0×</span>
+      </div>
+      <p class="ko" lang="ko">짐을 맡길 수 있어요?</p>
+      <p class="rom">Jimeul matgil su isseoyo?</p>
+      <p class="en">Can I leave my luggage here?</p>
+      <div class="player-row">
+        <button class="play" type="button" aria-label="Play track 17: LUGGAGE STORAGE">
+          <svg class="ic-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l11-6.5a1 1 0 0 0 0-1.72l-11-6.5A1 1 0 0 0 8 5.5z"/></svg>
+          <svg class="ic-pause" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="5" width="4.2" height="14" rx="1.2"/><rect x="13.8" y="5" width="4.2" height="14" rx="1.2"/></svg>
+        </button>
+        <div class="player-main">
+          <div class="bar" role="presentation"><div class="bar-fill"></div></div>
+          <div class="segs">
+            <button class="seg seg-slow" type="button" data-jump="slow" aria-label="Jump to slow pronunciation 0.72 times speed">
+              <span class="seg-name">0.72× Slow</span><span class="seg-time">0:00</span>
+            </button>
+            <span class="seg-arrow" aria-hidden="true">→</span>
+            <button class="seg seg-nat" type="button" data-jump="nat" aria-label="Jump to natural speed 1.0 times">
+              <span class="seg-name">1.0× Natural</span><span class="seg-time">0:03</span>
+            </button>
+            <span class="dur">0:04</span>
+          </div>
+        </div>
+      </div>
+      <audio preload="none" src="assets/audio/korea-travel-cheat-sheet/17-luggage-storage.mp3" data-slow-end="2.171" data-nat-start="3.088" data-nat-end="4.475" data-dur="4.832"></audio>
+    </article>
+
+    <article class="card" id="card-18" style="--accent:#5E5489;--accent-deep:#3D3560;--accent-soft:#E6E3EF">
+      <div class="card-top">
+        <span class="cnum">18</span>
+        <span class="place">CARD PROBLEM</span>
+        <span class="speed-badge" aria-label="Plays 0.72 times slow, then 1.0 times natural speed">0.72× → 1.0×</span>
+      </div>
+      <p class="ko" lang="ko">카드가 안 돼요. 현금으로 계산할게요.</p>
+      <p class="rom">Kadeuga an dwaeyo. Hyeongeumeuro gyesanhalgeyo.</p>
+      <p class="en">My card isn’t working. I’ll pay in cash.</p>
+      <div class="player-row">
+        <button class="play" type="button" aria-label="Play track 18: CARD PROBLEM">
+          <svg class="ic-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l11-6.5a1 1 0 0 0 0-1.72l-11-6.5A1 1 0 0 0 8 5.5z"/></svg>
+          <svg class="ic-pause" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="5" width="4.2" height="14" rx="1.2"/><rect x="13.8" y="5" width="4.2" height="14" rx="1.2"/></svg>
+        </button>
+        <div class="player-main">
+          <div class="bar" role="presentation"><div class="bar-fill"></div></div>
+          <div class="segs">
+            <button class="seg seg-slow" type="button" data-jump="slow" aria-label="Jump to slow pronunciation 0.72 times speed">
+              <span class="seg-name">0.72× Slow</span><span class="seg-time">0:00</span>
+            </button>
+            <span class="seg-arrow" aria-hidden="true">→</span>
+            <button class="seg seg-nat" type="button" data-jump="nat" aria-label="Jump to natural speed 1.0 times">
+              <span class="seg-name">1.0× Natural</span><span class="seg-time">0:04</span>
+            </button>
+            <span class="dur">0:07</span>
+          </div>
+        </div>
+      </div>
+      <audio preload="none" src="assets/audio/korea-travel-cheat-sheet/18-card-problem.mp3" data-slow-end="3.669" data-nat-start="4.591" data-nat-end="7.059" data-dur="7.424"></audio>
+    </article>
+
+    <article class="card" id="card-19" style="--accent:#C24E6C;--accent-deep:#8E2A48;--accent-soft:#FBE0E6">
+      <div class="card-top">
+        <span class="cnum">19</span>
+        <span class="place">BEAUTY SHOPPING</span>
+        <span class="speed-badge" aria-label="Plays 0.72 times slow, then 1.0 times natural speed">0.72× → 1.0×</span>
+      </div>
+      <p class="ko" lang="ko">민감한 피부에 맞는 제품이 있어요?</p>
+      <p class="rom">Mingamhan pibue matneun jepumi isseoyo?</p>
+      <p class="en">Do you have something for sensitive skin?</p>
+      <div class="player-row">
+        <button class="play" type="button" aria-label="Play track 19: BEAUTY SHOPPING">
+          <svg class="ic-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l11-6.5a1 1 0 0 0 0-1.72l-11-6.5A1 1 0 0 0 8 5.5z"/></svg>
+          <svg class="ic-pause" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="5" width="4.2" height="14" rx="1.2"/><rect x="13.8" y="5" width="4.2" height="14" rx="1.2"/></svg>
+        </button>
+        <div class="player-main">
+          <div class="bar" role="presentation"><div class="bar-fill"></div></div>
+          <div class="segs">
+            <button class="seg seg-slow" type="button" data-jump="slow" aria-label="Jump to slow pronunciation 0.72 times speed">
+              <span class="seg-name">0.72× Slow</span><span class="seg-time">0:00</span>
+            </button>
+            <span class="seg-arrow" aria-hidden="true">→</span>
+            <button class="seg seg-nat" type="button" data-jump="nat" aria-label="Jump to natural speed 1.0 times">
+              <span class="seg-name">1.0× Natural</span><span class="seg-time">0:04</span>
+            </button>
+            <span class="dur">0:07</span>
+          </div>
+        </div>
+      </div>
+      <audio preload="none" src="assets/audio/korea-travel-cheat-sheet/19-beauty-shopping.mp3" data-slow-end="3.419" data-nat-start="4.353" data-nat-end="6.632" data-dur="7.002"></audio>
+    </article>
+
+    <article class="card" id="card-20" style="--accent:#3B6FC4;--accent-deep:#1D3E7A;--accent-soft:#DCE7F7">
+      <div class="card-top">
+        <span class="cnum">20</span>
+        <span class="place">KTX &amp; INTERCITY BUS</span>
+        <span class="speed-badge" aria-label="Plays 0.72 times slow, then 1.0 times natural speed">0.72× → 1.0×</span>
+      </div>
+      <p class="ko" lang="ko"><span class="slot">[목적지]</span>행 표 한 장 주세요.</p>
+      <p class="rom">[destination]-haeng pyo han jang juseyo.</p>
+      <p class="en">One ticket to [destination], please.</p><p class="ex"><span class="ex-tag">Audio example</span> <strong lang="ko">부산행 표 한 장 주세요.</strong> <span class="ex-rom">Busanhaeng pyo han jang juseyo.</span> <span class="ex-en">One ticket to Busan, please.</span> Swap <em>부산행</em> for your own destination + <em>-행</em> (e.g. 대전행, 광주행).</p>
+      <div class="player-row">
+        <button class="play" type="button" aria-label="Play track 20: KTX &amp; INTERCITY BUS">
+          <svg class="ic-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l11-6.5a1 1 0 0 0 0-1.72l-11-6.5A1 1 0 0 0 8 5.5z"/></svg>
+          <svg class="ic-pause" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="5" width="4.2" height="14" rx="1.2"/><rect x="13.8" y="5" width="4.2" height="14" rx="1.2"/></svg>
+        </button>
+        <div class="player-main">
+          <div class="bar" role="presentation"><div class="bar-fill"></div></div>
+          <div class="segs">
+            <button class="seg seg-slow" type="button" data-jump="slow" aria-label="Jump to slow pronunciation 0.72 times speed">
+              <span class="seg-name">0.72× Slow</span><span class="seg-time">0:00</span>
+            </button>
+            <span class="seg-arrow" aria-hidden="true">→</span>
+            <button class="seg seg-nat" type="button" data-jump="nat" aria-label="Jump to natural speed 1.0 times">
+              <span class="seg-name">1.0× Natural</span><span class="seg-time">0:02</span>
+            </button>
+            <span class="dur">0:04</span>
+          </div>
+        </div>
+      </div>
+      <audio preload="none" src="assets/audio/korea-travel-cheat-sheet/20-ktx-bus.mp3" data-slow-end="1.98" data-nat-start="2.9" data-nat-end="4.157" data-dur="4.513"></audio>
+    </article>
+  </main>
+
+  <footer class="page">
+    <p><strong>AI-assisted clear Korean pronunciation</strong> &mdash; not a native human studio recording. Audio script is taken directly from the printed cards and verified against the card copy.</p>
+    <p>Created by a certified Korean language teacher &amp; multicultural education specialist.</p>
+    <p>Korea Travel Cheat Sheet &middot; 20 Point-and-Show Cards &middot; Updated January 2027</p>
+  </footer>
+</div>
+<script>
+(function () {
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.card'));
+  var current = null;
+  function stopOthers(except) {
+    cards.forEach(function (c) {
+      var a = c.querySelector('audio');
+      if (a !== except && !a.paused) { a.pause(); }
+    });
+  }
+  function paint(c) {
+    var a = c.querySelector('audio');
+    var fill = c.querySelector('.bar-fill');
+    var segSlow = c.querySelector('.seg-slow');
+    var segNat = c.querySelector('.seg-nat');
+    var dur = parseFloat(a.dataset.dur) || a.duration || 1;
+    var t = a.currentTime || 0;
+    fill.style.width = Math.max(0, Math.min(100, (t / dur) * 100)) + '%';
+    var slowEnd = parseFloat(a.dataset.slowEnd);
+    var natStart = parseFloat(a.dataset.natStart);
+    segSlow.classList.toggle('active', !a.paused && t < slowEnd);
+    segNat.classList.toggle('active', !a.paused && t >= natStart);
+    segSlow.classList.toggle('done', t >= slowEnd);
+    c.classList.toggle('playing', !a.paused);
+  }
+  cards.forEach(function (c) {
+    var a = c.querySelector('audio');
+    var play = c.querySelector('.play');
+    var bar = c.querySelector('.bar');
+    play.addEventListener('click', function () {
+      if (a.paused) {
+        stopOthers(a);
+        current = c;
+        var p = a.play();
+        if (p && p.catch) p.catch(function () {});
+      } else {
+        a.pause();
+      }
+    });
+    c.querySelectorAll('.seg').forEach(function (b) {
+      b.addEventListener('click', function () {
+        var a2 = c.querySelector('audio');
+        stopOthers(a2);
+        a2.currentTime = b.dataset.jump === 'slow' ? 0 : parseFloat(a2.dataset.natStart);
+        var p = a2.play();
+        if (p && p.catch) p.catch(function () {});
+      });
+    });
+    bar.addEventListener('click', function (ev) {
+      var r = bar.getBoundingClientRect();
+      var f = (ev.clientX - r.left) / r.width;
+      var dur = parseFloat(a.dataset.dur) || a.duration || 1;
+      a.currentTime = Math.max(0, Math.min(dur - 0.05, f * dur));
+      paint(c);
+    });
+    a.addEventListener('loadedmetadata', function () { paint(c); });
+    a.addEventListener('play', function () {
+      stopOthers(a);
+      cards.forEach(function (o) { if (o !== c) o.classList.remove('playing'); });
+      paint(c);
+    });
+    a.addEventListener('timeupdate', function () { paint(c); });
+    a.addEventListener('pause', function () { paint(c); });
+    a.addEventListener('ended', function () {
+      c.classList.remove('playing');
+      c.querySelectorAll('.seg').forEach(function (s) { s.classList.remove('active'); });
+      c.querySelector('.bar-fill').style.width = '100%';
+    });
+  });
+})();
+</script>
+</body>
+</html>
